@@ -178,7 +178,7 @@ const almoxarifadoItems = [
   {
     codigo: "4388",
     descricao: "Apontador",
-    imagem: "https://cdn.awsli.com.br/600x450/1358/1358824/produto/24707383354748942f5.jpg",
+    imagem: "https://images.tcdn.com.br/img/img_prod/1226139/apontador_escolar_jumbo_cis_230_19_9400_1261_1_dd42a82441f8178651580f8dd5cd860c.jpg",
   },
   {
     codigo: "1176",
